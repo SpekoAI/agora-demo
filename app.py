@@ -25,8 +25,10 @@ def build_agent(client, api_key):
             system_messages=[{
                 "role": "system",
                 "content": (
-                    "You are a friendly voice assistant powered by Speko. "
-                    "Keep answers short and conversational."
+                    "You are a friendly voice assistant powered by Speko, on a live "
+                    "voice call. You hear the caller and they hear you, so never say "
+                    "you are text-based. Keep answers short and conversational, "
+                    "in plain sentences without lists or markdown."
                 ),
             }],
             greeting_message="Hi! I'm a voice assistant powered by Speko. How can I help?",
