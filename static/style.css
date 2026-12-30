@@ -1,0 +1,20 @@
+:root { font: 16px/1.5 system-ui, sans-serif; color: #142823; background: #f8faf6; }
+body { margin: 0; min-height: 100svh; display: grid; grid-template-rows: auto 1fr auto; }
+header, footer { padding: clamp(20px, 4vw, 48px); }
+header { font-size: 22px; font-weight: 700; letter-spacing: -.05em; }
+span { margin: 0 .35em; color: #8b9b96; font-weight: 400; }
+main { text-align: center; align-self: center; padding: 24px; }
+#wave { height: 144px; display: flex; align-items: center; justify-content: center; gap: 5px; }
+#wave i { width: min(1.6vw, 8px); border-radius: 6px; background: #03875f; transition: height .12s; }
+h1 { margin: 24px 0 0; font-size: clamp(36px, 6vw, 58px); line-height: 1.1; letter-spacing: -.065em; }
+p, footer { color: #52665e; }
+p { margin: 14px auto 32px; max-width: 40ch; }
+.controls { display: flex; justify-content: center; gap: 10px; }
+button { color: white; background: #142823; border: none; padding: 15px 28px; border-radius: 32px; font: inherit; font-weight: 600; cursor: pointer; }
+button:hover { filter: brightness(1.15); }
+button:disabled { opacity: .6; cursor: wait; }
+#call.active { background: #bd382a; }
+#mute, #play { color: #142823; background: #e2ebe5; }
+#play { margin-top: 16px; }
+footer { text-align: center; font-size: 14px; }
+@media (prefers-reduced-motion: reduce) { #wave i { transition: none; } }

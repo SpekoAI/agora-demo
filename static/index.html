@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Speko × Agora · Voice assistant</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/style.css">
+  <script defer crossorigin="anonymous" integrity="sha384-3VpBOt5a2UNFT0hh2ETI6DX8fwu4QEA1WXCHlszw5gL30gEkGiv2u9zhnEezjYRd"
+    src="https://cdn.jsdelivr.net/npm/agora-rtc-sdk-ng@4.25.0/AgoraRTC_N-production.js"></script>
+  <script defer src="/static/call.js"></script>
+</head>
+<body>
+  <header>Speko <span>×</span> Agora</header>
+  <main>
+    <div id="wave" aria-hidden="true"></div>
+    <h1>Voice assistant</h1>
+    <p id="status" role="status">Start a call and allow microphone access.</p>
+    <div class="controls">
+      <button id="mute" hidden>Mute</button>
+      <button id="call">Start call</button>
+    </div>
+    <button id="play" hidden>Enable audio playback</button>
+  </main>
+  <footer>Agora Conversational AI Engine <span>·</span> Speko STT, LLM &amp; TTS</footer>
+</body>
+</html>

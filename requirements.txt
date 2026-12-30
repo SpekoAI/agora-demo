@@ -1,0 +1,4 @@
+agora-agents==2.21.0
+Flask==3.1.3
+itsdangerous==2.2.0
+python-dotenv==1.2.5
